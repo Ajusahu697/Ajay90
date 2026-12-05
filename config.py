@@ -38,6 +38,7 @@ GAME_MAP = {
     "YonoVip": {"api": "yonovip", "ui": "YonoVip"},
     "789Jackpots": {"api": "789jackpots", "ui": "789Jackpots"},
     "INDRummy": {"api": "indrummy", "ui": "INDRummy"},
+    "SpinDost": {"api": "spindost", "ui": "SpinDost"},
     "YonoGames": {"api": "yonogames", "ui": "YonoGames"},
     "SpinCrush": {"api": "spincrush", "ui": "SpinCrush"},
     "YonoSlots": {"api": "yonoslots", "ui": "YonoSlots"},
@@ -57,7 +58,14 @@ GAME_MAP = {
     "SpinRummy": {"api": "spinrummy", "ui": "spinrummy"},
     "Spin101": {"api": "spin101", "ui": "Spin101"},
     "SagaSlots": {"api": "sagaslots", "ui": "SagaSlots"},
-    "LoveRummy": {"api": "loverummy", "ui": "LoveRummy"}
+    "LoveRummy": {"api": "loverummy", "ui": "LoveRummy"},
+    "SpinWinner": {"api": "spinwinner", "ui": "SpinWinner"},
+    "JaiHo777": {"api": "jaiho777", "ui": "JaiHo777"},
+    "JeetSpin": {"api": "jeetspin", "ui": "JeetSpin"},
+    "SpinGold": {"api": "spingold", "ui": "SpinGold"},
+    "JaiHoSpin": {"api": "jaihospin", "ui": "JaiHoSpin"},
+    "Hindi777": {"api": "hindi777", "ui": "Hindi777"},
+    "JaiHoRummy": {"api": "jaihorummy", "ui": "JaiHoRummy"}
 }
 
 API_TO_UI = {v["api"].lower(): v["ui"] for v in GAME_MAP.values()}
